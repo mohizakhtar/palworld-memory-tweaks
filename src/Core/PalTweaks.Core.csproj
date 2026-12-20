@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>PalTweaks.Core</RootNamespace>
+    <AssemblyName>PalTweaks.Core</AssemblyName>
+  </PropertyGroup>
+</Project>

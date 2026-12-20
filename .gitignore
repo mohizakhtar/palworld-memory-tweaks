@@ -1,0 +1,40 @@
+# build output
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+*.user
+*.suo
+*.cache
+
+# Visual Studio / Rider
+.vs/
+.idea/
+*.sln.iml
+
+# NuGet
+packages/
+*.nupkg
+project.assets.json
+
+# installer artifacts
+installer/out/
+scripts/tmp/
+*.msi
+*.exe
+*.pdb
+
+# logs and dumps
+logs/
+*.log
+dumps/
+*.dmp
+
+# local config overrides
+config/local.*.json
+*.local.json
+
+# OS cruft
+Thumbs.db
+.DS_Store

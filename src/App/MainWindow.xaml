@@ -1,0 +1,46 @@
+<Window x:Class="PalTweaks.App.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="palworld-memory-tweaks" Height="520" Width="760"
+        Background="#14161a">
+  <Grid Margin="12">
+    <Grid.RowDefinitions>
+      <RowDefinition Height="Auto"/>
+      <RowDefinition Height="*"/>
+      <RowDefinition Height="Auto"/>
+    </Grid.RowDefinitions>
+
+    <StackPanel Orientation="Horizontal" Grid.Row="0">
+      <TextBlock Text="palworld-memory-tweaks" Foreground="#e6e6e6" FontSize="18" FontWeight="SemiBold"/>
+      <TextBlock x:Name="AttachStatus" Text="  [detached]" Foreground="#d9534f" VerticalAlignment="Center" Margin="12,0,0,0"/>
+    </StackPanel>
+
+    <TabControl Grid.Row="1" Margin="0,12,0,0" Background="#1c1f24" Foreground="#e6e6e6">
+      <TabItem Header="ESP">
+        <StackPanel Margin="8">
+          <CheckBox x:Name="EspEnabled" Content="enable esp overlay" Foreground="#e6e6e6"/>
+          <CheckBox x:Name="EspBoxes" Content="bounding boxes" Foreground="#e6e6e6" Margin="0,6,0,0"/>
+          <CheckBox x:Name="EspHealth" Content="health bars" Foreground="#e6e6e6" Margin="0,6,0,0"/>
+        </StackPanel>
+      </TabItem>
+      <TabItem Header="Aimbot">
+        <StackPanel Margin="8">
+          <CheckBox x:Name="AimbotEnabled" Content="enable aimbot" Foreground="#e6e6e6"/>
+          <TextBlock Text="fov (px)" Foreground="#e6e6e6" Margin="0,8,0,0"/>
+          <Slider x:Name="AimbotFov" Minimum="10" Maximum="800" Value="180"/>
+        </StackPanel>
+      </TabItem>
+      <TabItem Header="Memory">
+        <StackPanel Margin="8">
+          <CheckBox x:Name="SpeedHack" Content="speed hack (x1.5)" Foreground="#e6e6e6"/>
+          <CheckBox x:Name="NoRecoil" Content="no recoil" Foreground="#e6e6e6" Margin="0,6,0,0"/>
+        </StackPanel>
+      </TabItem>
+    </TabControl>
+
+    <StackPanel Orientation="Horizontal" Grid.Row="2" HorizontalAlignment="Right">
+      <Button Content="apply" Click="OnApply" Margin="0,0,8,0"/>
+      <Button Content="panic (END)" Click="OnPanic"/>
+    </StackPanel>
+  </Grid>
+</Window>

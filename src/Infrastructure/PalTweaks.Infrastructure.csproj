@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>PalTweaks.Infrastructure</RootNamespace>
+    <AssemblyName>PalTweaks.Infrastructure</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Core\PalTweaks.Core.csproj" />
+  </ItemGroup>
+</Project>

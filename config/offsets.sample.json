@@ -1,0 +1,13 @@
+{
+  "UWorld": 0x0,
+  "PersistentLevel": 0x0,
+  "GameState": 0x0,
+  "PlayerController": 0x0,
+  "EntityList": 0x0,
+  "EntityCount": 0x0,
+  "LocalPlayer": 0x0,
+  "CameraManager": 0x0,
+  "SpeedScale": 0x0,
+  "RecoilPitch": 0x0,
+  "RecoilYaw": 0x0
+}
